@@ -31,8 +31,8 @@ been traced yet.
 | `pi400.kicad_sym`, `sym-lib-table` | Project symbol library: the 40-pin GPIO header (symbol `pi400:Pi400_GPIO_J8`), the Bourns SM51625L (symbol `pi400:SM51625L`, footprint `pi400:Transformer_Ethernet_Bourns_SM51625L`) and the Renesas DA9121 core buck (symbol `pi400:DA9121`, footprint `pi400:Renesas_WLCSP-24_2.48x1.68mm_Layout6x4_P0.4mm`; to go at about (196.6, 146.1), long side vertical, balls A/B toward its two inductors). DA9121 not placed yet. Also the Richtek RT9742GGJ5 (`0F=`) 1 A power switch that feeds the GPIO 5 V pins (symbol `pi400:RT9742GGJ5`, copied from the stock `RT9742AGJ5F` because the stock library has no GGJ5; footprint is the stock `Package_TO_SOT_SMD:TSOT-23-5`). Not placed yet |
 | `pmic.kicad_sch` | PMIC sheet (page 2, sheet block at the bottom left of the root). Parts take the Pi 4 rev 1.4 reduced-schematic designator wherever the match is one-to-one. The MaxLinear MxL7704 is U2 (symbol `pi400:MxL7704`, footprint `pi400:QFN-32-1EP_5x5mm_P0.5mm_EP3.8x3.8mm_MxL7704`, both copied from [pi4-boardview](https://github.com/dpetzel/pi4-boardview) `lib/pi4_common`), pin 1 bottom left as on the board. Its buck inductors L1-L4 use the Pi 4 values and ratings, with footprint `Inductor_SMD:L_1008_2520Metric` (about 2.0 x 2.5 mm, measured on the top photo): L1 top left (LX1, 3V3 path), L3 bottom left (1V1_DDR), L4 top right (VDD_CORE), L2 bottom right (1V8). The caps were matched by position and size on a PMIC close-up, with Pi 4 values: C12 10u 0603 5V_SYS (top left), C8 47u 0805 1V1_DDR (left of L3), C6 22u 0603 1V8 (right of L2), TP13 on 1V8. C9007-C9010 (4x 22u 0603 VIN input caps beside the chip) are some of the Pi 4's C3/C5/C7/C9, and C9012/C9013 (47u 0805 VDD_CORE, above VOUT4 and right of L4) are two of C10/C11/C14; which is which is not known, so they keep `9###` numbers. Also C13 100n 0201 on VDDIO (pin 1, 3V3), C2 4u7 0402 on LDO_OUT (pin 8, 3V3_AUD),, R38 between L1 and 3V3: 0805 marked R100 (0.1 Ohm; a 0R jumper on the Pi 4), and the VIN_LDO filter: R2 10R 0402 from 5V to pin 7 (the black 0402 below pins 5-8) and C1 10u 0603 to GND (in the schematic only; not yet found on the board) |
 | `fp-lib-table` | Footprint library table |
-| `tools/boardview.py`, `tools/template.html` | Exporter (HTML viewer + `.brd`) and the viewer it fills in |
-| `.github/workflows/boardview.yml` | CI: builds the boardview and deploys it to Pages |
+| `boardview.toml` | Boardview settings: title, repo link, disclaimer |
+| `.github/workflows/boardview.yml` | CI: builds the boardview with [kicad-boardview](https://github.com/dpetzel/kicad-boardview) and deploys it to Pages |
 
 The photo-processing scripts and image working copies are not part of this repository.
 
@@ -74,22 +74,22 @@ your change before it's merged.
 
 ### Building locally
 
-The exporter needs KiCad's `pcbnew` Python module. With Docker:
+The boardview is built by [kicad-boardview](https://github.com/dpetzel/kicad-boardview), which needs KiCad's `pcbnew`
+Python module. Clone it next to this repo, then with Docker:
 
 ```sh
-docker run --rm -v "$PWD":/w -w /w kicad/kicad:10.0 python3 tools/boardview.py pi400.kicad_pcb
+docker run --rm -v "$PWD/..":/w -w /w/pi400-boardview kicad/kicad:10.0 python3 ../kicad-boardview/boardview.py site
 ```
 
 or with the Python bundled with KiCad (on Windows, `"C:\Program Files\KiCad\10.0\bin\python.exe"`):
 
 ```sh
-python3 tools/boardview.py pi400.kicad_pcb
+python3 ../kicad-boardview/boardview.py site
 ```
 
-Both write `boardview/pi400-boardview.html` and `boardview/pi400.brd`. Options: `-o DIR`, `--no-photo`,
-`--kicad-nets-only` (skip nets derived from copper; see the notes at the top of `tools/boardview.py`).
-KiCad exports the last *saved* board, so save before building. Until the board outline is drawn on `Edge.Cuts`, the
-viewer uses the box around the parts and photos.
+Both write `_site/`, as CI builds it: `index.html` (the viewer), `pi400-boardview.html` and `pi400.brd`. KiCad exports
+the last *saved* board, so save before building. Until the board outline is drawn on `Edge.Cuts`, the viewer uses the
+box around the parts and photos.
 
 The boardview files are build output and not committed.
 
