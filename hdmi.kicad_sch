@@ -2362,7 +2362,7 @@
 				)
 			)
 		)
-		(property "Notes" "Marking 6V=. No enable pin: switches on as soon as it has VIN and GND. Output feeds the HDMI 5 V line. Pin map (1 VIN, 2 VOUT, 3 GND) matches the standard KiCad symbol and the bench readings. On 20764.1 the original part failed and a donor 6V=3H2 gave 5 V in, 0 V out, ~474 ohm to ground on the output. U9001 is an unofficial number (9xxx = not from the real board)."
+		(property "Notes" "Marking 6V=. No enable pin: switches on as soon as it has VIN and GND. Output feeds the HDMI 5 V line. Pin map (1 VIN, 2 VOUT, 3 GND) matches the standard KiCad symbol and the measurements. U9001 is an unofficial number (9xxx = not from the real board)."
 			(at 127 44.45 0)
 			(hide yes)
 			(show_name no)
