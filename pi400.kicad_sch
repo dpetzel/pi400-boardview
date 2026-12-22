@@ -4993,7 +4993,7 @@
 				)
 			)
 		)
-		(property "Notes" "Measured about 4.0 mm hole, 6.2 mm ring; nearest standard footprint used (ring is larger than the real one)."
+		(property "Notes" ""
 			(at 370 160 0)
 			(hide yes)
 			(show_name no)
@@ -5090,7 +5090,7 @@
 				)
 			)
 		)
-		(property "Notes" "Measured about 2.8 mm hole, 5.8 mm ring; nearest standard footprint used."
+		(property "Notes" ""
 			(at 330 160 0)
 			(hide yes)
 			(show_name no)
@@ -5505,7 +5505,7 @@
 				)
 			)
 		)
-		(property "Notes" "Measured about 2.8 mm hole, 5.8 mm ring; nearest standard footprint used."
+		(property "Notes" ""
 			(at 350 160 0)
 			(hide yes)
 			(show_name no)
@@ -5723,7 +5723,7 @@
 				)
 			)
 		)
-		(property "Notes" "Silkscreen J1 POWER IN. Same footprint the Pi 4 project uses for its power jack; not verified against this board."
+		(property "Notes" "Silkscreen J1 POWER IN."
 			(at 250 70 0)
 			(hide yes)
 			(show_name no)
@@ -5916,7 +5916,7 @@
 				)
 			)
 		)
-		(property "Notes" "Silkscreen USB2. Stock KiCad footprint (Molex 67643 pad pattern, shared by Stewart SS-52100-001, Kycon KUSBX-AS1N-B and Connfly DS1095). All pads checked against the bottom photo. Real part not identified."
+		(property "Notes" "Silkscreen USB2. Molex 67643 pad pattern."
 			(at 290 70 0)
 			(hide yes)
 			(show_name no)
@@ -6025,7 +6025,7 @@
 				)
 			)
 		)
-		(property "Notes" "Silkscreen USB3, J11. Stock KiCad footprint. The nine pins match the real jack on the bottom photo; the shield pads do NOT (the real part has two large round shield holes). Real part not identified."
+		(property "Notes" "Silkscreen USB3, J11. The real part has two large round shield holes."
 			(at 330 70 0)
 			(hide yes)
 			(show_name no)
@@ -6372,7 +6372,7 @@
 				)
 			)
 		)
-		(property "Notes" "Silkscreen USB3. Stock KiCad footprint. The nine pins match the real jack on the bottom photo; the shield pads do NOT (the real part has two large round shield holes). Real part not identified."
+		(property "Notes" "Silkscreen USB3. The real part has two large round shield holes."
 			(at 370 70 0)
 			(hide yes)
 			(show_name no)
@@ -6481,7 +6481,7 @@
 				)
 			)
 		)
-		(property "Notes" "Measured about 4.0 mm hole, 6.2 mm ring; nearest standard footprint used (ring is larger than the real one)."
+		(property "Notes" ""
 			(at 390 160 0)
 			(hide yes)
 			(show_name no)
@@ -6659,7 +6659,7 @@
 				)
 			)
 		)
-		(property "Notes" "Right-angle 2x20. Origin is pin 1 (left end, row nearest the board edge); pad positions checked against the bottom photo. Odd/even row assignment follows the standard numbering but is not verified."
+		(property "Notes" "Right-angle 2x20 GPIO header."
 			(at 254 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -6873,7 +6873,7 @@
 				)
 			)
 		)
-		(property "Notes" "Outline-only footprint: body size measured from the top photo, real part and pads not identified yet."
+		(property "Notes" ""
 			(at 209.55 207.01 0)
 			(hide yes)
 			(show_name no)

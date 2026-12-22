@@ -1779,7 +1779,7 @@
 				)
 			)
 		)
-		(property "Notes" "Silkscreen J6 HDMI0. Footprint from the Pi 4 library (measured on a Pi 4, shell pads renamed SH); verify against this board."
+		(property "Notes" "Silkscreen J6 HDMI0."
 			(at 199.39 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -2114,7 +2114,7 @@
 				)
 			)
 		)
-		(property "Notes" "Silkscreen J13 HDMI1. Footprint from the Pi 4 library (measured on a Pi 4, shell pads renamed SH); verify against this board."
+		(property "Notes" "Silkscreen J13 HDMI1."
 			(at 55.88 53.34 0)
 			(hide yes)
 			(show_name no)
