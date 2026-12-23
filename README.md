@@ -7,8 +7,10 @@ been traced yet.
 
 > [!WARNING]
 > **Unofficial, incomplete and possibly wrong.**
-> * **Not official.** Not made, endorsed or checked by Raspberry Pi Ltd, and not based on official schematics or layout
->   files. "Raspberry Pi" is a trademark of Raspberry Pi Ltd; this project is not affiliated with it.
+> * **Not official.** Not made, endorsed or checked by Raspberry Pi Ltd. Some part designators and
+>   values come from the published [reduced schematic of the Raspberry Pi 4](https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-reduced-schematics.pdf).
+>   The rest comes from photos, measurements and datasheets. "Raspberry Pi" is a trademark of Raspberry Pi Ltd;
+>   this project is not affiliated with it.
 > * **Made by a hobbyist.** Reverse engineered by an untrained hobbyist from photos and multimeter probing, not by an
 >   electronics professional.
 > * **Incomplete and possibly wrong.** Many parts are unidentified and most nets are untraced. Positions, values, part

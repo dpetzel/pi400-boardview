@@ -6,3 +6,4 @@ repo = "https://github.com/dpetzel/pi400-boardview"
 [notice]
 maker = "Raspberry Pi Ltd"
 trademark = "Raspberry Pi"
+sources = '''Some part designators and values come from the published <a href="https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-reduced-schematics.pdf" target="_blank" rel="noopener">reduced schematic of the Raspberry Pi 4</a>. The rest comes from photos, measurements and datasheets.'''
